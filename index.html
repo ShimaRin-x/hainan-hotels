@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none';">
+  <title>环海南岛 · 13晚住宿指南（1.31–2.13）</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">2027.01.31 – 02.13 · 西进东出 1,014 km · 2人AA</p>
+      <h1 class="hero-title">环海南岛 · 13晚住宿指南</h1>
+      <p class="hero-subtitle">国内携程 / 同程实时核价 · 评论区好评差评排雷 · 支持青旅 · 严守人均 ≤ ¥150/晚</p>
+      <div class="hero-badges">
+        <span class="pill pill-info">11 站 · 13 晚</span>
+        <span class="pill pill-good">含洗衣房 / 电梯标注</span>
+        <span class="pill pill-warn">已剔除 45 km 郊区与虫咬雷坑</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="budget-bar" aria-label="预算档位与实时计算器">
+    <div class="budget-inner">
+      <div class="preset-group" id="preset-group" role="tablist" aria-label="快捷方案切换"></div>
+      <div class="summary-strip" aria-live="polite">
+        <div class="summary-metric">
+          <span class="metric-label">13 晚人均总计</span>
+          <strong class="metric-value" id="total-pp">¥0</strong>
+        </div>
+        <div class="summary-divider" aria-hidden="true"></div>
+        <div class="summary-metric">
+          <span class="metric-label">均摊 / 人 / 晚</span>
+          <strong class="metric-value metric-accent" id="avg-pp">¥0</strong>
+        </div>
+        <div class="summary-divider" aria-hidden="true"></div>
+        <div class="summary-metric">
+          <span class="metric-label">两人整间总计</span>
+          <strong class="metric-value metric-muted" id="total-room">¥0</strong>
+        </div>
+      </div>
+      <p class="budget-hint">点下方任意一站的卡片可自由混搭档位，上方 AA 账单会实时重算。</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section" aria-labelledby="stops-heading">
+      <div class="section-head">
+        <h2 id="stops-heading">逐日 11 站三档对比</h2>
+        <span class="section-meta">点击每站三档即可自由组合</span>
+      </div>
+      <div class="timeline" id="stops-list"></div>
+    </section>
+
+    <section class="section" aria-labelledby="audit-heading">
+      <div class="section-head">
+        <h2 id="audit-heading">评论区深挖：避坑与红榜</h2>
+        <span class="section-meta">逐家点进详情页与差评核验</span>
+      </div>
+      <div class="audit-grid">
+        <div class="audit-card audit-bad">
+          <h3 class="audit-title">🚫 坚决避坑（已淘汰）</h3>
+          <ul class="audit-list" id="blacklist"></ul>
+        </div>
+        <div class="audit-card audit-good">
+          <h3 class="audit-title">✅ 评论区实测红榜</h3>
+          <ul class="audit-list" id="redlist"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="action-heading">
+      <div class="section-head">
+        <h2 id="action-heading">下单与骑行实操提醒</h2>
+        <span class="section-meta">锁房顺序 &amp; 电话确认</span>
+      </div>
+      <div class="tips-card" id="tips-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>数据核验时间：2026-12-23（国内携程白银贵宾 / 同程实时抓价，春节动态房价以下单实付为准）</p>
+    <p>飞猪首轮查询后触发验证码，下单前可在飞猪 App 顺手复核同名店是否叠加 F3 红包。</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
